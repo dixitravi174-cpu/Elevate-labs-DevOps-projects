@@ -4,7 +4,7 @@ metadata:
   name: gitops-web-app
   namespace: default
 spec:
-  replicas: 2
+  replicas: 4
   selector:
     matchLabels:
       app: gitops-web
